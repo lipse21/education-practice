@@ -171,10 +171,17 @@ def FIG(path, caption, width=16):
 def SHOT(caption, what):
     global fig_no
     fig_no += 1
-    p = doc.add_paragraph()
-    p.paragraph_format.first_line_indent = Cm(0)
-    r = p.add_run('[МЕСТО ДЛЯ СКРИНШОТА: %s]' % what)
-    r.bold = True
+    img = os.path.join(ROOT, 'pictures', 'ris%02d.png' % fig_no)
+    if os.path.exists(img):
+        p = doc.add_paragraph()
+        p.paragraph_format.alignment = WD_ALIGN_PARAGRAPH.CENTER
+        p.paragraph_format.first_line_indent = Cm(0)
+        p.add_run().add_picture(img, width=Cm(16))
+    else:
+        p = doc.add_paragraph()
+        p.paragraph_format.first_line_indent = Cm(0)
+        r = p.add_run('[МЕСТО ДЛЯ СКРИНШОТА: %s]' % what)
+        r.bold = True
     c = doc.add_paragraph()
     c.paragraph_format.alignment = WD_ALIGN_PARAGRAPH.CENTER
     c.paragraph_format.first_line_indent = Cm(0)
@@ -765,7 +772,8 @@ TBL('Метрики качества и объёма кода',
         ['Функций Python, покрытых тестами', '7 из 7'],
     ])
 H2('4.5. Организация хранения кода, данных и документации')
-P('Проект хранится в Git-репозитории на GitHub: REPO_URL. Базовый коммит '
+P('Проект хранится в Git-репозитории на GitHub: '
+  'https://github.com/lipse21/education-practice. Базовый коммит '
   'отчёта: BASE_HASH. Структура репозитория приведена в таблице 10, история '
   'коммитов – на рисунке 16, вид репозитория на GitHub – на рисунке 17. '
   'Коммиты осмысленные и повторяют ход работ: данные, процедурная реализация, '
