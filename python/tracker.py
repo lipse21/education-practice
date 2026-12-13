@@ -38,6 +38,8 @@ def milestone_progress(data, milestone_id):
     for c in criteria:
         if last_build["results"].get(str(c["id"]), False):
             met += 1
+    if not criteria:
+        return 0.0
     return met / len(criteria) * 100
 
 
@@ -103,7 +105,7 @@ def overdue_milestones(data, today):
     """Milestone с прошедшим сроком, которые ещё не приняты."""
     result = []
     for m in data["milestones"]:
-        if m["due_date"] <= today and milestone_status(data, m["id"]) != "принят":
+        if m["due_date"] < today and milestone_status(data, m["id"]) != "принят":
             result.append(m["name"])
     return result
 

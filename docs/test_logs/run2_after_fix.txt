@@ -1,0 +1,16 @@
+test_accept_alpha (test_tracker.TestTracker.test_accept_alpha) ... ok
+test_accept_beta_second_build (test_tracker.TestTracker.test_accept_beta_second_build) ... ok
+test_due_today_is_not_overdue (test_tracker.TestTracker.test_due_today_is_not_overdue) ... ok
+test_milestone_status (test_tracker.TestTracker.test_milestone_status) ... ok
+test_overdue (test_tracker.TestTracker.test_overdue) ... ok
+test_progress_alpha (test_tracker.TestTracker.test_progress_alpha) ... ok
+test_progress_beta_last_build (test_tracker.TestTracker.test_progress_beta_last_build) ... ok
+test_progress_empty_milestone (test_tracker.TestTracker.test_progress_empty_milestone) ... ok
+test_reject_beta_below_threshold (test_tracker.TestTracker.test_reject_beta_below_threshold) ... ok
+test_reject_gold_critical (test_tracker.TestTracker.test_reject_gold_critical) ... ok
+test_report_contains_project (test_tracker.TestTracker.test_report_contains_project) ... ok
+
+----------------------------------------------------------------------
+Ran 11 tests in 0.002s
+
+OK

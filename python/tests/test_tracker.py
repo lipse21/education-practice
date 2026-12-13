@@ -25,10 +25,12 @@ class TestTracker(unittest.TestCase):
         self.assertAlmostEqual(tracker.milestone_progress(self.data, 2), 100.0)
 
     def test_progress_empty_milestone(self):
-        # milestone без критериев не должен ронять программу
+        # milestone без критериев, но со сборкой, не должен ронять программу
         empty = {"id": 4, "kind": "alpha", "name": "Empty",
                  "due_date": "2026-12-31", "required_progress": 50, "criteria": []}
         self.data["milestones"].append(empty)
+        self.data["builds"].append({"id": 105, "milestone_id": 4, "version": "0.0",
+                                    "build_date": "2026-12-01", "results": {}})
         self.assertEqual(tracker.milestone_progress(self.data, 4), 0.0)
 
     def test_accept_alpha(self):
