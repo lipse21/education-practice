@@ -1,0 +1,22 @@
+************* Module tracker
+python\tracker.py:133:0: C0304: Final newline missing (missing-final-newline)
+python\tracker.py:10:0: C0116: Missing function or method docstring (missing-function-docstring)
+python\tracker.py:15:0: C0116: Missing function or method docstring (missing-function-docstring)
+python\tracker.py:19:19: C0209: Formatting a regular string which could be an f-string (consider-using-f-string)
+python\tracker.py:22:0: C0116: Missing function or method docstring (missing-function-docstring)
+python\tracker.py:26:19: C0209: Formatting a regular string which could be an f-string (consider-using-f-string)
+python\tracker.py:80:23: C0209: Formatting a regular string which could be an f-string (consider-using-f-string)
+python\tracker.py:117:17: C0209: Formatting a regular string which could be an f-string (consider-using-f-string)
+python\tracker.py:118:17: C0209: Formatting a regular string which could be an f-string (consider-using-f-string)
+python\tracker.py:120:21: C0209: Formatting a regular string which could be an f-string (consider-using-f-string)
+python\tracker.py:125:21: C0209: Formatting a regular string which could be an f-string (consider-using-f-string)
+************* Module main
+python\main.py:39:0: C0304: Final newline missing (missing-final-newline)
+python\main.py:10:0: C0116: Missing function or method docstring (missing-function-docstring)
+python\main.py:16:14: C0209: Formatting a regular string which could be an f-string (consider-using-f-string)
+python\main.py:24:14: C0209: Formatting a regular string which could be an f-string (consider-using-f-string)
+python\main.py:29:10: C0209: Formatting a regular string which could be an f-string (consider-using-f-string)
+
+----------------------------------------------------------------------
+Your code has been rated at 8.56/10 -- below fail-under threshold (10)
+
