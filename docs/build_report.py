@@ -45,7 +45,11 @@ def compact(p):
         if r.font.size is None:
             r.font.size = Pt(12)
     if not p.runs:
-        rpr = p._p.get_or_add_pPr().get_or_add_rPr()
+        ppr = p._p.get_or_add_pPr()
+        rpr = ppr.find(qn('w:rPr'))
+        if rpr is None:
+            rpr = OxmlElement('w:rPr')
+            ppr.append(rpr)
         sz = OxmlElement('w:sz'); sz.set(qn('w:val'), '24')
         rpr.append(sz)
 
