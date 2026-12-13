@@ -1,0 +1,84 @@
+{
+  "today": "2026-12-13",
+  "project": {
+    "name": "Звёздный курьер",
+    "publisher": "Северный ветер",
+    "contract_date": "2026-08-15"
+  },
+  "milestones": [
+    {
+      "id": 1,
+      "kind": "alpha",
+      "name": "Alpha",
+      "due_date": "2026-10-01",
+      "required_progress": 50,
+      "criteria": [
+        {"id": 11, "name": "Игровой цикл запускается без ошибок", "critical": true},
+        {"id": 12, "name": "Управление персонажем реализовано", "critical": false},
+        {"id": 13, "name": "Первый уровень проходим", "critical": false},
+        {"id": 14, "name": "Сохранение прогресса работает", "critical": false},
+        {"id": 15, "name": "Базовый UI готов", "critical": false}
+      ]
+    },
+    {
+      "id": 2,
+      "kind": "beta",
+      "name": "Beta",
+      "due_date": "2026-11-15",
+      "required_progress": 80,
+      "criteria": [
+        {"id": 21, "name": "Все уровни доступны", "critical": true},
+        {"id": 22, "name": "Баланс сложности настроен", "critical": false},
+        {"id": 23, "name": "Звук и музыка подключены", "critical": false},
+        {"id": 24, "name": "Локализация RU/EN выполнена", "critical": false},
+        {"id": 25, "name": "Стабильные 30 FPS на целевых устройствах", "critical": false},
+        {"id": 26, "name": "Критические баги закрыты", "critical": true}
+      ]
+    },
+    {
+      "id": 3,
+      "kind": "gold",
+      "name": "Gold",
+      "due_date": "2026-12-10",
+      "required_progress": 100,
+      "criteria": [
+        {"id": 31, "name": "Все критерии Beta выполнены", "critical": true},
+        {"id": 32, "name": "Производительность на целевых платформах подтверждена", "critical": true},
+        {"id": 33, "name": "Локализация проверена носителем языка", "critical": false},
+        {"id": 34, "name": "Страницы магазинов подготовлены", "critical": false},
+        {"id": 35, "name": "Финальный трейлер готов", "critical": false},
+        {"id": 36, "name": "Документация передана издателю", "critical": false}
+      ]
+    }
+  ],
+  "builds": [
+    {
+      "id": 101,
+      "milestone_id": 1,
+      "version": "0.1",
+      "build_date": "2026-09-28",
+      "results": {"11": true, "12": true, "13": true, "14": false, "15": true}
+    },
+    {
+      "id": 102,
+      "milestone_id": 2,
+      "version": "0.5",
+      "build_date": "2026-11-10",
+      "results": {"21": true, "22": true, "23": true, "24": false, "25": false, "26": true}
+    },
+    {
+      "id": 103,
+      "milestone_id": 2,
+      "version": "0.6",
+      "build_date": "2026-11-20",
+      "results": {"21": true, "22": true, "23": true, "24": true, "25": true, "26": true}
+    },
+    {
+      "id": 104,
+      "milestone_id": 3,
+      "version": "0.9",
+      "build_date": "2026-12-08",
+      "results": {"31": true, "32": false, "33": true, "34": true, "35": true, "36": true}
+    }
+  ]
+}
