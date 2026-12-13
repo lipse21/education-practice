@@ -171,7 +171,7 @@ def FIG(path, caption, width=16):
 def SHOT(caption, what):
     global fig_no
     fig_no += 1
-    img = os.path.join(ROOT, 'pictures', 'ris%02d.png' % fig_no)
+    img = os.path.join(BASE, 'pictures', 'ris%02d.png' % fig_no)
     if os.path.exists(img):
         p = doc.add_paragraph()
         p.paragraph_format.alignment = WD_ALIGN_PARAGRAPH.CENTER
